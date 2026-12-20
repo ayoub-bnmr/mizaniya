@@ -5,6 +5,8 @@ slug: ar/zakat
 layout: article
 lang: ar
 dir: rtl
+print_label: طباعة هذه الصفحة
+label_checked_sep: " · تحققت المعلومات في "
 label_home: الرئيسية
 label_updated: آخر تحديث
 date: 2026-12-20

@@ -157,7 +157,7 @@ def render(meta, body, pages):
     nav = "".join(
         f'<a href="{base}/{n["slug"]}/">{esc(n["label"])}</a>' for n in c["nav"]
     )
-    crumbs = [{"@type": "ListItem", "position": 1, "name": c.get('label_home','Home'), "item": base + "/"}]
+    crumbs = [{"@type": "ListItem", "position": 1, "name": (meta.get('label_home') or c.get('label_home','Home')), "item": base + "/"}]
     if meta.get("section"):
         hub = next((p for p in pages if p.get("title") == meta["section"]), None)
         if hub:
@@ -203,7 +203,8 @@ def render(meta, body, pages):
                 "".join(f'<li><a href="{url_for(p)}">{esc(p["title"])}</a></li>' for p in rel),
             )
 
-    printbtn = f'<button class="printbtn" onclick="window.print()">{c.get("print_label", "Print this page")}</button>' if meta.get("print") == "yes" else ""
+    lbl_print = meta.get("print_label") or c.get("print_label", "Print this page")
+    printbtn = f'<button class="printbtn" onclick="window.print()">{lbl_print}</button>' if meta.get("print") == "yes" else ""
 
     return f"""<!doctype html>
 <html lang="{lang}" dir="{c.get('dir', 'ltr')}">
@@ -239,11 +240,11 @@ def render(meta, body, pages):
 <nav>{nav}</nav>
 </div></header>
 <main id="main" class="wrap">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="{base}/">{c.get('label_home','Home')}</a>{''.join(f' <span>/</span> <a href="{cr["item"]}">{esc(cr["name"])}</a>' for cr in crumbs[1:])}</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{base}/">{(meta.get('label_home') or c.get('label_home','Home'))}</a>{''.join(f' <span>/</span> <a href="{cr["item"]}">{esc(cr["name"])}</a>' for cr in crumbs[1:])}</nav>
 <article>
 {printbtn}
 <h1>{esc(title)}</h1>
-<p class="meta">{f'<time datetime="{date}">' + c.get('label_updated','Updated') + f' {date}</time>' if date else ''}{(c.get('label_checked_sep',' · Prices and details checked ') + checked) if checked else ''}</p>
+<p class="meta">{f'<time datetime="{date}">' + (meta.get('label_updated') or c.get('label_updated','Updated')) + f' {date}</time>' if date else ''}{((meta.get('label_checked_sep') or c.get('label_checked_sep',' · Prices and details checked ')) + checked) if checked else ''}</p>
 {ad_slot('top')}
 {md(body)}
 {ad_slot('bottom')}
