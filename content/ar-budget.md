@@ -5,6 +5,7 @@ slug: ar/budget
 layout: article
 lang: ar
 dir: rtl
+nav: ar
 print_label: طباعة هذه الصفحة
 label_checked_sep: " · تحققت المعلومات في "
 label_home: الرئيسية

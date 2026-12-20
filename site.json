@@ -43,5 +43,27 @@
   "label_checked_sep": " · Informations vérifiées le ",
   "print_label": "Imprimer cette page",
   "footer_line": "Mizaniya est un site d'information financière générale, publié par Ayoub Bnmr.",
-  "footer_disclaimer": "Information générale, pas un conseil financier personnalisé. Nous ne recommandons aucun produit, ne promettons aucun rendement, et ne présentons pas les produits à intérêt comme une option."
+  "footer_disclaimer": "Information générale, pas un conseil financier personnalisé. Nous ne recommandons aucun produit, ne promettons aucun rendement, et ne présentons pas les produits à intérêt comme une option.",
+  "nav_ar": [
+    {
+      "slug": "ar/budget",
+      "label": "الميزانية"
+    },
+    {
+      "slug": "ar/epargne",
+      "label": "الادخار"
+    },
+    {
+      "slug": "ar/zakat",
+      "label": "الزكاة"
+    },
+    {
+      "slug": "ar/riba",
+      "label": "الربا"
+    },
+    {
+      "slug": "",
+      "label": "Français"
+    }
+  ]
 }
