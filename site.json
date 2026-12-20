@@ -27,6 +27,10 @@
     {
       "slug": "arnaques",
       "label": "Arnaques"
+    },
+    {
+      "slug": "ar",
+      "label": "العربية"
     }
   ],
   "ads": {
