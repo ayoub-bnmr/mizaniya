@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mizaniya.netlify.app/sitemap.xml
+Sitemap: https://mizaniya-ma.netlify.app/sitemap.xml
