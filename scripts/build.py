@@ -203,7 +203,7 @@ def render(meta, body, pages):
                 "".join(f'<li><a href="{url_for(p)}">{esc(p["title"])}</a></li>' for p in rel),
             )
 
-    printbtn = '<button class="printbtn" onclick="window.print()">Print this page</button>' if meta.get("print") == "yes" else ""
+    printbtn = f'<button class="printbtn" onclick="window.print()">{c.get("print_label", "Print this page")}</button>' if meta.get("print") == "yes" else ""
 
     return f"""<!doctype html>
 <html lang="{lang}" dir="{c.get('dir', 'ltr')}">
