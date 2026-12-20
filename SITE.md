@@ -44,8 +44,8 @@ Network status: Adsterra (removed, its creatives could not be filtered), Hilltop
 
 ## Unfinished, and what to do next
 
-- Arabic covers five pages (home, budget, zakat, riba, saving). Still French only: dettes, arnaques, investissement-halal, revenus-irreguliers, fiches.
-- The budget and zakat examples carry a `checked:` date and need a monthly re-check of the figures they quote.
+- Arabic covers six pages (home, budget, zakat, riba, saving, debt). Still French only: arnaques, investissement-halal, revenus-irreguliers, fiches, a-propos, confidentialite.
+- The budget and zakat examples carry a `checked:` date and need a monthly re-check.
 
 ## How this site is built and deployed
 
