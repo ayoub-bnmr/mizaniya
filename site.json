@@ -1,0 +1,19 @@
+{
+  "name": "Mizaniya",
+  "tagline": "Budget, épargne et zakat expliqués simplement, avec des exemples chiffrés en dirhams.",
+  "base_url": "https://mizaniya.netlify.app",
+  "default_lang": "fr",
+  "publisher": "Ayoub Bnmr",
+  "goatcounter": "https://mizaniya.goatcounter.com/count",
+  "default_image": "assets/share.jpg",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at https://bauval.org https://*.highperformanceformat.com https://*.adsterra.com https://*.bauval.org; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+  "nav": [
+    {"slug": "budget", "label": "Budget"},
+    {"slug": "epargne", "label": "Épargne"},
+    {"slug": "zakat", "label": "Zakat"},
+    {"slug": "dettes", "label": "Dettes"},
+    {"slug": "arnaques", "label": "Arnaques"}
+  ],
+  "ads": {"top": "", "bottom": ""},
+  "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Mizaniya</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Retournez à <a href=\"/\">l'accueil</a>.</p></main></body></html>"
+}
