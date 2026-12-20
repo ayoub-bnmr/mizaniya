@@ -33,5 +33,9 @@
     "top": "",
     "bottom": ""
   },
-  "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Mizaniya</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Retournez à <a href=\"/\">l'accueil</a>.</p></main></body></html>"
+  "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Mizaniya</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Retournez à <a href=\"/\">l'accueil</a>.</p></main></body></html>",
+  "label_home": "Accueil",
+  "label_updated": "Mis à jour le",
+  "label_checked_sep": " · Informations vérifiées le ",
+  "print_label": "Imprimer cette page"
 }
