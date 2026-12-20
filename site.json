@@ -37,5 +37,7 @@
   "label_home": "Accueil",
   "label_updated": "Mis à jour le",
   "label_checked_sep": " · Informations vérifiées le ",
-  "print_label": "Imprimer cette page"
+  "print_label": "Imprimer cette page",
+  "footer_line": "Mizaniya est un site d'information financière générale, publié par Ayoub Bnmr.",
+  "footer_disclaimer": "Information générale, pas un conseil financier personnalisé. Nous ne recommandons aucun produit, ne promettons aucun rendement, et ne présentons pas les produits à intérêt comme une option."
 }
