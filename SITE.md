@@ -1,6 +1,9 @@
 # Mizaniya - site note
 
-**Live at:** https://ayoub-bnmr.github.io/mizaniya/  (the surge.sh copy was torn down on 21 December 2026)
+**Live at:** https://ayoub-bnmr.github.io/mizaniya/  (github.io is the only host.)
+
+Both old surge deployments were removed on 21 December 2026: mizaniya-finance.surge.sh and the earlier mizaniya-ma.surge.sh. Both answer 404. Do not deploy to surge again; a second host serving the same pages competes with the canonical one in search.
+
 **Language:** French, with five Arabic pages (/ar/)
 **What it is:** Halal personal finance for Moroccans: budget, saving, zakat, riba, debt, scams.
 
