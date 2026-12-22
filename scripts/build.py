@@ -244,6 +244,7 @@ def render(meta, body, pages):
 <script data-goatcounter="{c['goatcounter']}" async src="//gc.zgo.at/count.js"></script>
 {ads_lib_tag}
 <script src="{base}/assets/ad-guard.js" defer></script>
+{('<script src="' + base + '/' + meta["script"].lstrip("/") + '" defer></script>') if meta.get("script") else ""}
 {''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)}
 </head>
 <body>
