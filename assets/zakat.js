@@ -18,7 +18,9 @@
     silverNisab: "النصاب بالفضة (595 غراما)",
     above: "فوق النصاب",
     below: "تحت النصاب",
-    gap: "الفارق",
+    situation: "الوضع",
+    gap: "الفارق عن النصاب",
+    missing: "ينقص للوصول إلى النصاب",
     due: "الزكاة الواجبة (2,5 بالمئة)",
     monthly: "ما يعادل شهريا",
     needGold: "أدخل سعر غرام الذهب الخالص لحساب النصاب بالدرهم.",
@@ -44,7 +46,9 @@
     silverNisab: "Nisab argent (595 g)",
     above: "au-dessus du nisab",
     below: "en dessous du nisab",
-    gap: "Écart",
+    situation: "Situation",
+    gap: "Écart au nisab",
+    missing: "Il manque pour atteindre le nisab",
     due: "Zakat due (2,5 %)",
     monthly: "Équivalent par mois",
     needGold: "Entrez le prix du gramme d'or pur pour obtenir le nisab en dirhams.",
@@ -114,22 +118,32 @@
     var silverNisab = silverPrice ? 595 * silverPrice : 0;
     var aboveGold = goldNisab ? net >= goldNisab : null;
     var aboveSilver = silverNisab ? net >= silverNisab : null;
-    var due = 0, verdict = "";
+    var due = 0, verdict = "", usedNisab = 0, missing = 0;
 
-    if (aboveGold === true || aboveSilver === true) {
+    if (aboveGold === true) {
       due = net * 0.025;
-      if (aboveGold === true) { verdict = T.above + " (" + T.goldNisab + ")"; }
-      else { verdict = T.above + " (" + T.silverNisab + ")"; }
-      if (aboveGold === false && aboveSilver === true) { notes.push(T.onlySilver); }
-    } else if (aboveGold === false && aboveSilver === false) {
+      usedNisab = goldNisab;
+      verdict = T.above + " · " + T.goldNisab;
+    } else if (aboveSilver === true) {
+      due = net * 0.025;
+      usedNisab = silverNisab;
+      verdict = T.above + " · " + T.silverNisab;
+      if (aboveGold === false) { notes.push(T.onlySilver); }
+    } else if (aboveGold === false || aboveSilver === false) {
       verdict = T.below;
+      var known = [];
+      if (goldNisab) { known.push(goldNisab); }
+      if (silverNisab) { known.push(silverNisab); }
+      if (known.length) { missing = Math.min.apply(null, known) - net; }
     }
 
     html += "<table class=\"calc-table\">";
     html += row(T.net, dh(net));
     if (goldPrice) { html += row(T.goldNisab, dh(goldNisab)); }
     if (silverPrice) { html += row(T.silverNisab, dh(silverNisab)); }
-    if (verdict) { html += row(T.gap, verdict); }
+    if (verdict) { html += row(T.situation, verdict); }
+    if (usedNisab) { html += row(T.gap, dh(net - usedNisab)); }
+    if (missing > 0) { html += row(T.missing, dh(missing)); }
     if (due > 0) {
       html += row(T.due, "<strong>" + dh(due) + "</strong>");
       html += row(T.monthly, dh(due / 12));
