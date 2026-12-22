@@ -19,6 +19,8 @@
     above: "فوق النصاب",
     below: "تحت النصاب",
     situation: "الوضع",
+    goldShort: "نصاب الذهب",
+    silverShort: "نصاب الفضة",
     gap: "الفارق عن النصاب",
     missing: "ينقص للوصول إلى النصاب",
     due: "الزكاة الواجبة (2,5 بالمئة)",
@@ -47,6 +49,8 @@
     above: "au-dessus du nisab",
     below: "en dessous du nisab",
     situation: "Situation",
+    goldShort: "nisab or",
+    silverShort: "nisab argent",
     gap: "Écart au nisab",
     missing: "Il manque pour atteindre le nisab",
     due: "Zakat due (2,5 %)",
@@ -123,11 +127,11 @@
     if (aboveGold === true) {
       due = net * 0.025;
       usedNisab = goldNisab;
-      verdict = T.above + " · " + T.goldNisab;
+      verdict = T.above + " " + T.goldShort;
     } else if (aboveSilver === true) {
       due = net * 0.025;
       usedNisab = silverNisab;
-      verdict = T.above + " · " + T.silverNisab;
+      verdict = T.above + " " + T.silverShort;
       if (aboveGold === false) { notes.push(T.onlySilver); }
     } else if (aboveGold === false || aboveSilver === false) {
       verdict = T.below;
