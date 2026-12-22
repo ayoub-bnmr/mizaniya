@@ -95,4 +95,3 @@ body.ads-on .ad-slot-bottom { min-height: 90px; }
 .calc-detail { margin-top: .6rem; }
 .calc-detail summary { cursor: pointer; font-size: .92rem; color: #4a463c; }
 .calc-empty { color: #4a463c; font-size: .92rem; }
-#z-reset { padding: .4rem .8rem; border: 1px solid #c9c2b2; background: #fff; border-radius: 6px; font: inherit; cursor: pointer; }

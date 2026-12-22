@@ -230,7 +230,7 @@ def render(meta, body, pages):
     ads_on = any((c.get("ads", {}).get(k) or "").strip() for k in ("top","mid","bottom"))
     ads_lib_tag = (c.get("ads_lib") or "") if ads_on else ""
     return f"""<!doctype html>
-<html lang="{lang}" dir="{c.get('dir', 'ltr')}">
+<html lang="{lang}" dir="{meta.get('dir') or c.get('dir', 'ltr')}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
