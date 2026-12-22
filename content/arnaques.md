@@ -5,46 +5,49 @@ slug: arnaques
 layout: article
 section: Arnaques
 date: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-22
 checked: 20 décembre 2026
 print: yes
 faq: yes
 priority: 0.9
 ---
-<p class="lead">Une arnaque financière ne se reconnaît pas à son sérieux apparent, mais à sa structure. Six signaux suffisent à trier la quasi-totalité des offres, et il n'est pas besoin d'être expert pour les voir.</p>
+<p class="lead">Une arnaque financière se reconnaît à trois signes, et il suffit qu'un seul soit présent pour arrêter : un rendement garanti, une urgence, et un canal privé. Les trois ensemble, c'est une certitude. Cette page donne les signes, les schémas les plus courants au Maroc, et ce qu'il faut faire avant de payer quoi que ce soit.</p>
 
-<h2>Les six signaux</h2>
-<h3>1. Un rendement garanti et élevé</h3>
-<p>« 10 % par mois, garanti. » Un rendement élevé sans risque n'existe pas. Si quelqu'un le garantit, soit il ne comprend pas ce qu'il vend, soit il le sait et il ment. C'est le signal le plus fiable de tous.</p>
-<h3>2. Une pression pour décider vite</h3>
-<p>« L'offre se termine ce soir », « il ne reste que trois places », « ne le dis à personne ». L'urgence fabrique une décision sans réflexion. Une vraie opportunité supporte vingt-quatre heures d'attente.</p>
-<h3>3. Le gain vient du recrutement</h3>
-<p>Si vous gagnez surtout en faisant entrer d'autres personnes, ce n'est pas un investissement : c'est une pyramide, et elle s'effondre toujours sur les derniers arrivés, qui sont vos proches.</p>
-<h3>4. Aucune trace écrite</h3>
-<p>Pas de contrat, pas de reçu, pas de nom d'entreprise vérifiable, seulement un numéro WhatsApp et un compte à créditer au nom d'une personne. Sans trace, il n'y a rien à réclamer.</p>
-<h3>5. Le paiement passe par un particulier</h3>
-<p>Un virement vers le compte personnel d'un « responsable » plutôt que vers une société identifiée est une sortie d'argent sans recours. Vérifiez toujours à qui appartient le compte qui reçoit.</p>
-<h3>6. La démonstration sociale achetée</h3>
-<p>Captures de gains, voitures, liasses de billets, témoignages vidéo : tout cela se fabrique en une heure. Un écran qui affiche un solde n'est pas une preuve de retrait possible.</p>
-
-<h2>La phrase qui suffit</h2>
-<blockquote><p>« Merci, je ne décide jamais le jour même. Envoyez-moi le contrat et le nom de la société, je regarde demain. »</p></blockquote>
-<p>Un vendeur honnête envoie les documents. Un arnaqueur insiste, s'énerve, ou disparaît. Dans les deux cas, vous avez votre réponse sans conflit.</p>
-
-<h2>Les formes les plus courantes au Maroc</h2>
+<h2>Les trois signes</h2>
 <ul>
-<li><strong>Le faux placement en devises ou en crypto</strong> : une application qui affiche un solde qui monte, et un retrait qui devient impossible dès qu'on le demande.</li>
-<li><strong>Le « trader » qui gère votre compte</strong> : il promet de doubler la somme, et la somme disparaît avec lui.</li>
-<li><strong>Le faux agent bancaire</strong> : un appel qui annonce un problème sur votre compte et demande un code reçu par SMS. Aucune banque ne demande jamais ce code par téléphone.</li>
-<li><strong>Le groupe d'investissement payant</strong> : des signaux contre un abonnement mensuel, avec des captures de gains qui ne correspondent à aucun compte réel.</li>
-<li><strong>Le colis ou le gain à débloquer</strong> : un petit paiement demandé pour recevoir un lot important qui n'existe pas.</li>
+<li><strong>Un rendement garanti et élevé :</strong> aucun placement sérieux ne garantit un rendement élevé. La garantie et le rendement élevé ne vont pas ensemble, par construction.</li>
+<li><strong>L'urgence :</strong> « aujourd'hui seulement », « la place va partir ». L'urgence existe pour empêcher de vérifier.</li>
+<li><strong>Le canal privé :</strong> tout passe par WhatsApp ou Telegram, et l'entreprise n'a pas d'adresse ni de registre vérifiable.</li>
 </ul>
 
-<h2>Ce qu'il faut faire après</h2>
-<p>Signalez le compte et le numéro à la plateforme concernée, gardez les captures et les numéros de transaction, et parlez-en autour de vous : la personne qui se taira par honte sera la prochaine cible. Si une somme importante est partie, une plainte auprès des autorités est la seule voie qui laisse une trace.</p>
+<h2>Les schémas courants</h2>
+<ul>
+<li><strong>Le placement pyramidal :</strong> on vous paie avec l'argent des nouveaux arrivants. Cela fonctionne jusqu'à ce que les arrivées s'arrêtent, et vous perdez tout d'un coup.</li>
+<li><strong>Le faux courtier :</strong> un compte de trading qui affiche des gains que vous ne pouvez jamais retirer. Les chiffres à l'écran ne sont pas de l'argent.</li>
+<li><strong>Le crédit « sans conditions » :</strong> on vous demande de payer des « frais de dossier » avant de recevoir un prêt qui n'existe pas.</li>
+<li><strong>Le faux remboursement :</strong> on vous appelle pour récupérer un trop-perçu, et on vous demande vos codes.</li>
+<li><strong>Le groupe d'investissement :</strong> des membres qui montrent des gains et vous poussent à déposer. Ce sont souvent les mêmes personnes.</li>
+</ul>
 
-<h2>Questions fréquentes</h2>
-<h3>Comment vérifier une société rapidement ?</h3>
-<p>Cherchez son nom exact avec le mot « arnaque » et « avis », regardez depuis quand le site existe, et vérifiez si l'adresse et le numéro figurent ailleurs que sur son propre site. Une société qui n'existe que sur son site n'existe pas.</p>
-<h3>Un ami m'a présenté l'offre, cela change-t-il quelque chose ?</h3>
-<p>Non, et c'est souvent le contraire : les pyramides se propagent d'abord par les proches, qui y croient eux-mêmes. La bonne réponse est de protéger la relation en refusant poliment, pas d'accepter par loyauté.</p>
+<h2>Ce qu'il faut vérifier avant de payer</h2>
+<ul>
+<li>Le nom exact de la société, et son existence dans un registre officiel.</li>
+<li>Une adresse physique, pas seulement un numéro de téléphone.</li>
+<li>Un contrat écrit, avec les conditions de retrait.</li>
+<li>Le moyen de paiement : un virement vers un compte personnel est un signal d'alarme.</li>
+<li>Une recherche du nom avec le mot « arnaque » ou « plainte ». Une heure de recherche vaut mieux qu'une perte.</li>
+</ul>
+
+<h2>Ce qu'il ne faut jamais faire</h2>
+<ul>
+<li>Communiquer un code reçu par SMS, même à quelqu'un qui se présente comme votre banque.</li>
+<li>Envoyer de l'argent à un particulier pour « débloquer » un prêt.</li>
+<li>Donner l'accès à distance à votre téléphone.</li>
+<li>Signer un document que vous n'avez pas lu en entier.</li>
+</ul>
+
+<h2>Si vous vous êtes déjà fait avoir</h2>
+<p>Agissez vite : contactez votre banque pour bloquer les opérations, gardez toutes les preuves (messages, reçus, numéros), et déposez une plainte. La rapidité compte plus que la discrétion, et la honte est ce qui fait perdre le plus d'argent aux victimes.</p>
+
+<h2>Ce que cette page ne donne pas</h2>
+<p>Aucune liste de sociétés à éviter : une telle liste serait incomplète et vite fausse, et elle donnerait une fausse sécurité sur ce qui n'y figure pas. Les signes, eux, restent valables.</p>
