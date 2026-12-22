@@ -250,7 +250,7 @@ def render(meta, body, pages):
 <meta name="twitter:image" content="{image}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="{c['csp']}">
-<link rel="stylesheet" href="{base}/assets/style.css">
+<link rel="stylesheet" href="{base}/assets/style.css?v={script_ver('assets/style.css')}">
 <link rel="alternate" type="application/rss+xml" title="{esc(c['name'])}" href="{base}/feed.xml">
 <script data-goatcounter="{c['goatcounter']}" async src="//gc.zgo.at/count.js"></script>
 {ads_lib_tag}
