@@ -1,71 +1,73 @@
 {
- "name": "Mizaniya",
- "tagline": "Budget, épargne et zakat expliqués simplement, avec des exemples chiffrés en dirhams.",
- "base_url": "https://ayoub-bnmr.github.io/mizaniya",
- "default_lang": "fr",
- "publisher": "Ayoub Bnmr",
- "goatcounter": "https://mizaniya.goatcounter.com/count",
- "default_image": "assets/share.jpg",
- "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.adsterra.com https://*.highperformanceformat.com https://*.bauval.org https://bauval.org https://gc.zgo.at https://acscdn.com https://*.adcash.com https://yamaexchange.com https://*.yamaexchange.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
- "nav": [
-  {
-   "slug": "budget",
-   "label": "Budget"
+  "name": "Mizaniya",
+  "tagline": "Budget, épargne et zakat expliqués simplement, avec des exemples chiffrés en dirhams.",
+  "base_url": "https://ayoub-bnmr.github.io/mizaniya",
+  "default_lang": "fr",
+  "publisher": "Ayoub Bnmr",
+  "goatcounter": "https://mizaniya.goatcounter.com/count",
+  "default_image": "assets/share.jpg",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.adsterra.com https://*.highperformanceformat.com https://*.bauval.org https://bauval.org https://gc.zgo.at https://acscdn.com https://*.adcash.com https://yamaexchange.com https://*.yamaexchange.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+  "nav": [
+    {
+      "slug": "budget",
+      "label": "Budget"
+    },
+    {
+      "slug": "epargne",
+      "label": "Épargne"
+    },
+    {
+      "slug": "zakat",
+      "label": "Zakat"
+    },
+    {
+      "slug": "dettes",
+      "label": "Dettes"
+    },
+    {
+      "slug": "arnaques",
+      "label": "Arnaques"
+    },
+    {
+      "slug": "ar",
+      "label": "العربية"
+    }
+  ],
+  "ads": {
+    "top": "",
+    "mid": "",
+    "bottom": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>"
   },
-  {
-   "slug": "epargne",
-   "label": "Épargne"
-  },
-  {
-   "slug": "zakat",
-   "label": "Zakat"
-  },
-  {
-   "slug": "dettes",
-   "label": "Dettes"
-  },
-  {
-   "slug": "arnaques",
-   "label": "Arnaques"
-  },
-  {
-   "slug": "ar",
-   "label": "العربية"
-  }
- ],
- "ads": {
-  "top": "",
-  "mid": "",
-  "bottom": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>"
- },
- "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Mizaniya</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Retournez à <a href=\"/\">l'accueil</a>.</p></main></body></html>",
- "label_home": "Accueil",
- "label_updated": "Mis à jour le",
- "label_checked_sep": " · Informations vérifiées le ",
- "print_label": "Imprimer cette page",
- "footer_line": "Mizaniya est un site d'information financière générale, publié par Ayoub Bnmr.",
- "footer_disclaimer": "Information générale, pas un conseil financier personnalisé. Nous ne recommandons aucun produit, ne promettons aucun rendement, et ne présentons pas les produits à intérêt comme une option.",
- "nav_ar": [
-  {
-   "slug": "ar/budget",
-   "label": "الميزانية"
-  },
-  {
-   "slug": "ar/epargne",
-   "label": "الادخار"
-  },
-  {
-   "slug": "ar/zakat",
-   "label": "الزكاة"
-  },
-  {
-   "slug": "ar/riba",
-   "label": "الربا"
-  },
-  {
-   "slug": "",
-   "label": "Français"
-  }
- ],
- "ads_lib": "<script id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>"
+  "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Mizaniya</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Retournez à <a href=\"/\">l'accueil</a>.</p></main></body></html>",
+  "label_home": "Accueil",
+  "label_updated": "Mis à jour le",
+  "label_checked_sep": " · Informations vérifiées le ",
+  "print_label": "Imprimer cette page",
+  "footer_line": "Mizaniya est un site d'information financière générale, publié par Ayoub Bnmr.",
+  "footer_disclaimer": "Information générale, pas un conseil financier personnalisé. Nous ne recommandons aucun produit, ne promettons aucun rendement, et ne présentons pas les produits à intérêt comme une option.",
+  "nav_ar": [
+    {
+      "slug": "ar/budget",
+      "label": "الميزانية"
+    },
+    {
+      "slug": "ar/epargne",
+      "label": "الادخار"
+    },
+    {
+      "slug": "ar/zakat",
+      "label": "الزكاة"
+    },
+    {
+      "slug": "ar/riba",
+      "label": "الربا"
+    },
+    {
+      "slug": "",
+      "label": "Français"
+    }
+  ],
+  "ads_lib": "<script id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>",
+  "daily_label": "La règle du jour",
+  "daily_label_ar": "قاعدة اليوم"
 }
