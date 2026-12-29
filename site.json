@@ -1,73 +1,74 @@
 {
- "name": "Mizaniya",
- "tagline": "Budget, épargne et zakat expliqués simplement, avec des exemples chiffrés en dirhams.",
- "base_url": "https://ayoub-bnmr.github.io/mizaniya",
- "default_lang": "fr",
- "publisher": "Ayoub Bnmr",
- "goatcounter": "https://mizaniya.goatcounter.com/count",
- "default_image": "assets/share.jpg",
- "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.adsterra.com https://*.topcreativeformat.com https://*.profitablecpmratenetwork.com https://*.highperformanceformat.com https://*.bauval.org https://bauval.org https://gc.zgo.at https://acscdn.com https://*.adcash.com https://yamaexchange.com https://*.yamaexchange.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
- "nav": [
-  {
-   "slug": "budget",
-   "label": "Budget"
+  "name": "Mizaniya",
+  "tagline": "Budget, épargne et zakat expliqués simplement, avec des exemples chiffrés en dirhams.",
+  "base_url": "https://ayoub-bnmr.github.io/mizaniya",
+  "default_lang": "fr",
+  "publisher": "Ayoub Bnmr",
+  "goatcounter": "https://mizaniya.goatcounter.com/count",
+  "default_image": "assets/share.jpg",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.adsterra.com https://*.topcreativeformat.com https://*.profitablecpmratenetwork.com https://*.highperformanceformat.com https://*.bauval.org https://bauval.org https://gc.zgo.at https://acscdn.com https://*.adcash.com https://yamaexchange.com https://*.yamaexchange.com https://*.popads.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+  "nav": [
+    {
+      "slug": "budget",
+      "label": "Budget"
+    },
+    {
+      "slug": "epargne",
+      "label": "Épargne"
+    },
+    {
+      "slug": "zakat",
+      "label": "Zakat"
+    },
+    {
+      "slug": "dettes",
+      "label": "Dettes"
+    },
+    {
+      "slug": "arnaques",
+      "label": "Arnaques"
+    },
+    {
+      "slug": "ar",
+      "label": "العربية"
+    }
+  ],
+  "ads": {
+    "top": "<script type=\"text/javascript\">\n  atOptions = { 'key' : 'ddde3016dc3adc570a036c7e71e20496', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };\n</script>\n<script type=\"text/javascript\" src=\"https://bauval.org/22/ddde3016dc3adc570a036c7e71e20496\"></script>",
+    "mid": "<script type=\"text/javascript\">\n  atOptions = { 'key' : '12f88a0e06facee5999c736a1d1bcb18', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {} };\n</script>\n<script type=\"text/javascript\" src=\"https://bauval.org/22/12f88a0e06facee5999c736a1d1bcb18\"></script>",
+    "bottom": "<script type=\"text/javascript\">\n  atOptions = { 'key' : '12f88a0e06facee5999c736a1d1bcb18', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {} };\n</script>\n<script type=\"text/javascript\" src=\"https://bauval.org/22/12f88a0e06facee5999c736a1d1bcb18\"></script>"
   },
-  {
-   "slug": "epargne",
-   "label": "Épargne"
-  },
-  {
-   "slug": "zakat",
-   "label": "Zakat"
-  },
-  {
-   "slug": "dettes",
-   "label": "Dettes"
-  },
-  {
-   "slug": "arnaques",
-   "label": "Arnaques"
-  },
-  {
-   "slug": "ar",
-   "label": "العربية"
-  }
- ],
- "ads": {
-  "top": "<script type=\"text/javascript\">\n  atOptions = { 'key' : 'ddde3016dc3adc570a036c7e71e20496', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };\n</script>\n<script type=\"text/javascript\" src=\"https://bauval.org/22/ddde3016dc3adc570a036c7e71e20496\"></script>",
-  "mid": "<script type=\"text/javascript\">\n  atOptions = { 'key' : '12f88a0e06facee5999c736a1d1bcb18', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {} };\n</script>\n<script type=\"text/javascript\" src=\"https://bauval.org/22/12f88a0e06facee5999c736a1d1bcb18\"></script>",
-  "bottom": "<script type=\"text/javascript\">\n  atOptions = { 'key' : '12f88a0e06facee5999c736a1d1bcb18', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {} };\n</script>\n<script type=\"text/javascript\" src=\"https://bauval.org/22/12f88a0e06facee5999c736a1d1bcb18\"></script>"
- },
- "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Mizaniya</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Retournez à <a href=\"/\">l'accueil</a>.</p></main></body></html>",
- "label_home": "Accueil",
- "label_updated": "Mis à jour le",
- "label_checked_sep": " · Informations vérifiées le ",
- "print_label": "Imprimer cette page",
- "footer_line": "Mizaniya est un site d'information financière générale, publié par Ayoub Bnmr.",
- "footer_disclaimer": "Information générale, pas un conseil financier personnalisé. Nous ne recommandons aucun produit, ne promettons aucun rendement, et ne présentons pas les produits à intérêt comme une option.",
- "nav_ar": [
-  {
-   "slug": "ar/budget",
-   "label": "الميزانية"
-  },
-  {
-   "slug": "ar/epargne",
-   "label": "الادخار"
-  },
-  {
-   "slug": "ar/zakat",
-   "label": "الزكاة"
-  },
-  {
-   "slug": "ar/riba",
-   "label": "الربا"
-  },
-  {
-   "slug": "",
-   "label": "Français"
-  }
- ],
- "ads_lib": "",
- "daily_label": "La règle du jour",
- "daily_label_ar": "قاعدة اليوم"
+  "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Mizaniya</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Retournez à <a href=\"/\">l'accueil</a>.</p></main></body></html>",
+  "label_home": "Accueil",
+  "label_updated": "Mis à jour le",
+  "label_checked_sep": " · Informations vérifiées le ",
+  "print_label": "Imprimer cette page",
+  "footer_line": "Mizaniya est un site d'information financière générale, publié par Ayoub Bnmr.",
+  "footer_disclaimer": "Information générale, pas un conseil financier personnalisé. Nous ne recommandons aucun produit, ne promettons aucun rendement, et ne présentons pas les produits à intérêt comme une option.",
+  "nav_ar": [
+    {
+      "slug": "ar/budget",
+      "label": "الميزانية"
+    },
+    {
+      "slug": "ar/epargne",
+      "label": "الادخار"
+    },
+    {
+      "slug": "ar/zakat",
+      "label": "الزكاة"
+    },
+    {
+      "slug": "ar/riba",
+      "label": "الربا"
+    },
+    {
+      "slug": "",
+      "label": "Français"
+    }
+  ],
+  "ads_lib": "",
+  "daily_label": "La règle du jour",
+  "daily_label_ar": "قاعدة اليوم",
+  "popunder": "<script type=\"text/javascript\" data-cfasync=\"false\">\n/*<![CDATA[/* */\n(function(){var k=window,y=\"e26532f8a2e4f1ba7c7d998bd2d2590e\",i=[[\"siteId\",202-350-30+158+5332468],[\"minBid\",0],[\"popundersPerIP\",\"0\"],[\"delayBetween\",0],[\"default\",false],[\"defaultPerDay\",0],[\"topmostLayer\",\"auto\"]],g=[\"d3d3LmNkbjRhZHMuY29tL2JWTS9tc2hhNTEyLm1pbi5qcw==\",\"ZDNnNW92Zm5nanc5YncuY2xvdWRmcm9udC5uZXQvZS9OaXIvY2pxdWVyeS5hdHdoby5taW4uY3Nz\"],e=-1,j,u,q=function(){clearTimeout(u);e++;if(g[e]&&!(1824449490000<(new Date).getTime()&&1<e)){j=k.document.createElement(\"script\");j.type=\"text/javascript\";j.async=!0;var d=k.document.getElementsByTagName(\"script\")[0];j.src=\"https://\"+atob(g[e]);j.crossOrigin=\"anonymous\";j.onerror=q;j.onload=function(){clearTimeout(u);k[y.slice(0,16)+y.slice(0,16)]||q()};u=setTimeout(q,5E3);d.parentNode.insertBefore(j,d)}};if(!k[y]){try{Object.freeze(k[y]=i)}catch(e){}q()}})();\n/*]]>/* */\n</script>"
 }

@@ -262,6 +262,7 @@ def render(meta, body, pages):
     printbtn = f'<button class="printbtn" onclick="window.print()">{lbl_print}</button>' if meta.get("print") == "yes" else ""
 
     ads_on = any((c.get("ads", {}).get(k) or "").strip() for k in ("top","mid","bottom"))
+    popunder_tag = (c.get("popunder") or "")
     ads_lib_tag = (c.get("ads_lib") or "") if ads_on else ""
     daily = daily_pick(pages, meta, base) if meta["slug"] in ("index", "ar", "fr", "en") else ""
     return f"""<!doctype html>
@@ -288,7 +289,7 @@ def render(meta, body, pages):
 <link rel="stylesheet" href="{base}/assets/style.css?v={script_ver('assets/style.css')}">
 <link rel="alternate" type="application/rss+xml" title="{esc(c['name'])}" href="{base}/feed.xml">
 <script data-goatcounter="{c['goatcounter']}" async src="//gc.zgo.at/count.js"></script>
-{ads_lib_tag}
+{ads_lib_tag}{popunder_tag}
 <script src="{base}/assets/ad-guard.js?v=71b9fa38" defer></script>
 {('<script src="' + base + '/' + meta["script"].lstrip("/") + '?v=' + script_ver(meta["script"]) + '" defer></script>') if meta.get("script") else ""}
 {''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)}
